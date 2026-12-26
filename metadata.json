@@ -1,0 +1,8 @@
+{
+  "name": "Arclight Digital",
+  "description": "Website and mobile app development agency showcase with project inquiry booking, backend database persistence, email notifications, and WhatsApp integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
